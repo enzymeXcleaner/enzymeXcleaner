@@ -16,4 +16,4 @@ I lead the strategy and operations for Modern Trade distribution and internation
 - Business Operations & Commercial Strategy
 - Cross-border E-commerce & Digital Sales
 
-**Free agent skills:** [1688 Dropship Sourcing](https://github.com/enzymeXcleaner/dropship-sourcing) · [From Star to Hero Product](https://github.com/enzymeXcleaner/from-star-to-hero-product) · [LeadSales GT Channels](https://github.com/enzymeXcleaner/leadsalesGTchanels)
+**Free agent skills:** [1688 Dropship Sourcing](https://github.com/startoheroproducts/dropship-sourcing) · [From Star to Hero Product](https://github.com/startoheroproducts/from-star-to-hero-product) · [LeadSales GT Channels](https://github.com/startoheroproducts/leadsalesGTchanels)
